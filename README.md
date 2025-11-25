@@ -7,4 +7,4 @@ This repository contains analysis code, figures, and documentation for my master
 - Map upstream transcriptional regulators using **Epoch** GRN analysis  
 - Benchmark NK exhaustion dynamics against CD8⁺ T-cell exhaustion as a proof-of-concept  
 
-The full thesis (PDF) is available in the `docs/` directory, and the archived version can be accessed via DOI: [10.6342/NTU202500484](10.6342/NTU202500484).
+The full thesis (PDF) is available in the `docs/` directory, and the archived version can be accessed via DOI: [10.6342/NTU202500484](https://github.com/irislity/nk-exhaustion-masters-thesis/blob/main/docs/watermark_DOI.pdf).
